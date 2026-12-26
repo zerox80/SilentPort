@@ -1,6 +1,6 @@
 # SilentPort
 
-SilentPort is an Android application that helps users manage their digital wellbeing by monitoring app usage patterns and providing intelligent privacy controls. The app automatically tracks which applications you use frequently and which ones you haven't opened in a while, offering both usage insights and network protection through an integrated firewall system.
+SilentPort is an Android application that helps users manage their digital wellbeing by monitoring app usage patterns and providing intelligent privacy controls. The app automatically tracks which applications you use frequently and which ones you haven't opened in a while, offering both usage insights and network protection through an integrated firewall system..
 
 ## Why SilentPort?
 
